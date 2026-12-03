@@ -3,6 +3,8 @@
 **Purple-team systems builder. Open source first.**
 Building sovereign infrastructure, from the ground station to the cloud: systems I can run, secure, and recover without asking anyone's permission.
 
+**[Enter the lab →](https://lab.symbrook.io)**
+
 ---
 
 ### What I work on
